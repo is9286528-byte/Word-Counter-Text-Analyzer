@@ -1,0 +1,91 @@
+Test Cases
+
+Test Case 1: Normal Input
+
+Input:
+
+Python is easy. Python is fun.
+
+Expected Output:
+
+Words: 6
+Characters (with spaces): 30
+Sentences: 2
+
+Result: PASS
+
+---
+
+Test Case 2: Boundary / Minimum Input
+
+Input:
+
+Hello
+
+Expected Output:
+
+Words: 1
+Characters: 5
+Sentences: 1
+Unique words: 1
+
+Result: PASS
+
+---
+
+Test Case 3: Invalid Input
+
+(a) Empty Text
+
+Input:
+
+(empty)
+
+Expected Output:
+
+No text to analyse.
+
+(b) File Does Not Exist
+
+Input:
+
+notes.txt
+
+Expected Output:
+
+File 'notes.txt' not found.
+
+Result: PASS
+
+---
+
+Test Case 4: Different Valid Scenario
+
+Input:
+
+The cat saw the dog. The dog ran.
+
+Menu Option: 2 (Frequency)
+
+Expected Output:
+
+Top words:
+the: 3
+dog: 2
+
+Unique words: 5
+(cat, dog, ran, saw, the)
+
+Result: PASS
+
+---
+
+Test Summary
+
+Test Case| Description| Status
+TC1| Normal Input| PASS
+TC2| Minimum Input| PASS
+TC3| Invalid Input| PASS
+TC4| Frequency Analysis| PASS
+
+Conclusion: All four test cases are designed to verify the functionality of the Word Counter & Text Analyzer project.
